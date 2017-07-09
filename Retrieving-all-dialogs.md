@@ -11,7 +11,7 @@ chats = []
 last_date = None
 chunk_size = 20
 while True:
-    result = client.invoke(GetDialogsRequest(
+    result = client(GetDialogsRequest(
                  offset_date=last_date,
                  offset_id=0,
                  offset_peer=InputPeerEmpty(),
