@@ -2,6 +2,7 @@ There are several `offset_xyz=` parameters that have no effect at all, but there
 
 ```python
 from telethon.tl.functions.messages import GetDialogsRequest
+from telethon.tl.types import InputPeerEmpty
 
 
 dialogs = []
