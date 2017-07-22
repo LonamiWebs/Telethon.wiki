@@ -7,7 +7,7 @@ BlockingIOError: [Errno 35] Resource temporarily unavailable
 TimeoutError: The read operation exceeded the timeout.
 ```
 
-Please check this out before opening an issue.
+Please check this out before opening an issue. Thanks to [issue 172](https://github.com/LonamiWebs/Telethon/issues/172) for the debug level log.
 
 All examples shown here assume that you've successfully created a client as follows:
 ```python
