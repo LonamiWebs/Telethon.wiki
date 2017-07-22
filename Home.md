@@ -1,6 +1,6 @@
 This wiki page is meant to be a place where everyone can find and contribute examples on how to use Telethon.
 
-**It is very important** that your system time is on sync! Telegram won't send a reply back *at all* if your system time is too ahead of the current time, or too behind. This will most likely be the cause for the following errors:
+**It is very important** that your system time is [on sync](https://time.is/)! Telegram won't send a reply back *at all* if your system time is too ahead of the current time, or too behind. This will most likely be the cause for the following errors:
 ```
 BlockingIOError: [Errno 11] Resource temporarily unavailable
 BlockingIOError: [Errno 35] Resource temporarily unavailable
