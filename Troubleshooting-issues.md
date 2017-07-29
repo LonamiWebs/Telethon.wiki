@@ -2,7 +2,7 @@ Telethon makes use of the [`logging`](https://docs.python.org/3/library/logging.
 
 ```python
 import logging
-logging.basicConfig(level=logging.INFO)
+logging.basicConfig(level=logging.DEBUG)
 ```
 
 You can also use it in your own project very easily:
