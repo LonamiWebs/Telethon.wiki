@@ -1,5 +1,3 @@
-# Wall of Shame
-
 This project has an [issues](https://github.com/LonamiWebs/Telethon/issues) section for you to file **issues** whenever you encounter any when working with the library. Said section is **not** for issues on *your* program but rather issues with Telethon itself.
 
 If you have not made the effort to 1. [read the full `README-long.rst`](https://github.com/LonamiWebs/Telethon/blob/HEAD/README-long.rst) and 2. [look for the method you need](https://lonamiwebs.github.io/Telethon/), you will end up on the [Wall of Shame](https://github.com/LonamiWebs/Telethon/issues?q=is%3Aissue+label%3ARTFM+is%3Aclosed), i.e. all issues labeled ["RTFM"](http://www.urbandictionary.com/define.php?term=RTFM):
