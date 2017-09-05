@@ -1,6 +1,7 @@
 ## Working with messages
 * [Forwarding messages](Forwarding-messages)
 * [Searching messages](Searching-messages)
+* [Sending stickers](Sending-stickers)
 
 ## Users and chats
 * [Retrieving an entity](Retrieving-an-entity) (user or group).
