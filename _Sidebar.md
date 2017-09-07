@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Usage-Modes](Usage Modes)
+* [Usage Modes](Usage-Modes)
 * [Examples](Examples)
 * [Troubleshooting](Troubleshooting)
 * [Developing](Developing)
