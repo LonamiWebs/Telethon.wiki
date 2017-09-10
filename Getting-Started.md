@@ -1,3 +1,4 @@
+* [Installing Telethon](Installing-Telethon)
 * [Creating a Client](Creating-a-Client)
 * [Sending Requests](Sending-Requests)
 * [Working with Updates](Working-with-Updates)
