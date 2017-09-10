@@ -1,3 +1,5 @@
 * [Philosophy](Philosophy)
 * [Project structure](Project-structure)
 * [Coding style](Coding-style)
+* [Understanding the Type Language](Understanding-the-Type-Language)
+* [Tips for Porting the Project](Tips-for-Porting-the-Project)
