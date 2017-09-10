@@ -1,6 +1,5 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* [Usage Modes](Usage-Modes)
 * [Examples](Examples)
 * [Troubleshooting](Troubleshooting)
 * [Developing](Developing)
