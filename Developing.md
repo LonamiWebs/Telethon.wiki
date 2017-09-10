@@ -1,4 +1,5 @@
 * [Philosophy](Philosophy)
+* [API Status](API-Status)
 * [Project structure](Project-structure)
 * [Coding style](Coding-style)
 * [Understanding the Type Language](Understanding-the-Type-Language)
