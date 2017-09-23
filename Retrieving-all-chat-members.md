@@ -8,7 +8,7 @@ from telethon.tl.types import ChannelParticipantsSearch
 from time import sleep
 
 offset = 0
-limit = 100
+limit = 50
 all_participants = []
 
 while True:
@@ -18,7 +18,7 @@ while True:
     if not participants.users:
         break
     all_participants.extend(participants.users)
-    offset += limit
+    offset += len(participants.users)
     sleep(1)
 ```
 
