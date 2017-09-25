@@ -29,7 +29,6 @@ hint = 'hint'
 pw_salted = salt + pw + salt
 pw_hash = sha256(pw_salted).digest()
 
-password_new = PasswordInputSettings(new_salt=salt, new_password_hash=pw_hash, hint='hint')
 result = client(account.UpdatePasswordSettingsRequest(
     current_password_hash=salt,
     new_settings=PasswordInputSettings(
