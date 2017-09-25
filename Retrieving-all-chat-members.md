@@ -12,7 +12,7 @@ limit = 50
 all_participants = []
 
 while True:
-    participants = client(GetParticipantsRequest(
+    participants = client.invoke(GetParticipantsRequest(
         channel, ChannelParticipantsSearch(''), offset, limit
     ))
     if not participants.users:
