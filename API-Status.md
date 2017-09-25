@@ -1,6 +1,6 @@
 In an attempt to help everyone who works with the Telegram API, the library will by default report all *Remote Procedure Call* errors to [RPC PWRTelegram](https://rpc.pwrtelegram.xyz/), a public database anyone can query, made by [Daniil](https://github.com/danog). All the information sent is a ``GET`` request with the error code, error message and method used.
 
-If you still would like to opt out, simply set `client.session.report_errors = False` to disable this feature. However Daniil would really thank you if you helped him (and everyone) by keeping it on!
+If you still would like to opt out, simply set `client.session.report_errors = False` to disable this feature, or pass `report_errors=False` as a named parameter when creating a `TelegramClient` instance. However Daniil would really thank you if you helped him (and everyone) by keeping it on!
 
 ## Querying the API status
 The API is accessed through `GET` requests, which can be made for instance through `curl`. A JSON response will be returned.
