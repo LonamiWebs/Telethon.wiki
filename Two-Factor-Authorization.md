@@ -37,7 +37,7 @@ result = client(account.UpdatePasswordSettingsRequest(
         new_password_hash=pw_hash,
         hint=hint
     )
-)
+))
 ```
 
 Thanks to [issue 259](https://github.com/LonamiWebs/Telethon/issues/259) for the tip!
