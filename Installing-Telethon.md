@@ -1,10 +1,21 @@
-```bash
-pip install telethon
+```
+# pip install telethon
 ```
 
 If you get something like `"SyntaxError: invalid syntax"` or any other error while installing, it's probably because `pip` defaults to Python 2, which is **not supported**. Use `pip3` instead.
 
 If you already have the library installed, upgrade with `pip install --upgrade telethon`.
+
+You can also install the library directly from GitHub or a fork:
+```
+# pip install git+https://github.com/LonamiWebs/Telethon.git
+or
+$ git clone https://github.com/LonamiWebs/Telethon.git
+$ cd Telethon/
+# pip install -Ue .
+```
+
+If you don't have root access, simply pass the `--user` flag to the `pip` command.
 
 ## Manual installation
 
