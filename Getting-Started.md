@@ -1,5 +1,6 @@
 * [Installing Telethon](Installing-Telethon)
 * [Creating a Client](Creating-a-Client)
+* [`*.session` Files](Session-Files)
 * [Sending Requests](Sending-Requests)
 * [Working with Updates](Working-with-Updates)
 * [Accessing the Full API](Accessing-the-Full-API)
