@@ -33,7 +33,7 @@ def replier(update):
         client.send_message(PeerUser(update.user_id), update.message[::-1])
 
 
-client.add_update_handler(callback)
+client.add_update_handler(replier)
 input('Press enter to stop this!')
 ```
 
