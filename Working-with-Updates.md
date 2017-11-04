@@ -52,7 +52,7 @@ while True:
             continue
 
         print('I received', update)
-    except KeyboardIterrupt:
+    except KeyboardInterrupt:
         break
 
 client.disconnect()
