@@ -2,6 +2,6 @@ If you're from Iran or Russian, we have bad news for you. Telegram is much more 
 
 Telegram may also ban virtual (VoIP) phone numbers, as again, they're likely to be used for spam.
 
-If you want to check if your account has been limited, simply send a private message to [@SpamBot](https://t.me/SpamBot) through Telegram itself. You should notice this by getting errors like `PeerFloodError`, which means you're limitted, for instance, when sending a message to some accounts but not others.
+If you want to check if your account has been limited, simply send a private message to [@SpamBot](https://t.me/SpamBot) through Telegram itself. You should notice this by getting errors like `PeerFloodError`, which means you're limited, for instance, when sending a message to some accounts but not others.
 
 For more discussion, please see [issue 297](https://github.com/LonamiWebs/Telethon/issues/297).
