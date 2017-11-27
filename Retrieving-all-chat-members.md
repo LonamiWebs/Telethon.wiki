@@ -13,7 +13,7 @@ all_participants = []
 
 while True:
     participants = client.invoke(GetParticipantsRequest(
-        channel, ChannelParticipantsSearch(''), offset, limit
+        channel, ChannelParticipantsSearch(''), offset, limit, hash=0
     ))
     if not participants.users:
         break
@@ -23,3 +23,5 @@ while True:
 ```
 
 Note that `GetParticipantsRequest` returns [`ChannelParticipants`](https://lonamiwebs.github.io/Telethon/constructors/channels/channel_participants.html), which may have more information you need (like the role of the participants, total count of members, etc.)
+
+The `hash` of the request is **not** the channel hash. It's a special hash calculated based on the participants you already know about, so Telegram can avoid resending the whole thing. You can just leave it to 0.
