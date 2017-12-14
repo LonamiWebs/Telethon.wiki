@@ -16,6 +16,7 @@ Before reading any specific example, make sure to read the [common steps](Common
 * [Joining a chat or channel](Joining-a-chat-or-channel)
 * [Retrieving all chat members](Retrieving-all-chat-members) (channels too)
 * [Recent actions](Recent-actions)
+* [Admin Permissions](Admin-Permissions) (groups and channels).
 * [Increasing View Count](Increasing-View-Count) in a Channel.
 
 ## Bots
