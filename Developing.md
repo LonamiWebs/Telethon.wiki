@@ -5,3 +5,4 @@
 * [Coding style](Coding-style)
 * [Understanding the Type Language](Understanding-the-Type-Language)
 * [Tips for Porting the Project](Tips-for-Porting-the-Project)
+* [Telegram API in Other Languages](Telegram-API-in-other-languages)
