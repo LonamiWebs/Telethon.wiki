@@ -18,4 +18,4 @@ class DatabaseSession(Session):
         # load relevant data to the database
 ```
 
-You should read the [session.py](telethon/tl/session.py) source file to know what "relevant data" you need to keep track of.
+You should read the [session.py](https://github.com/LonamiWebs/Telethon/blob/master/telethon/tl/session.py) source file to know what "relevant data" you need to keep track of.
