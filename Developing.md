@@ -1,8 +1,0 @@
-* [Philosophy](Philosophy)
-* [API Status](API-Status)
-* [Test Servers](Test-Servers)
-* [Project structure](Project-structure)
-* [Coding style](Coding-style)
-* [Understanding the Type Language](Understanding-the-Type-Language)
-* [Tips for Porting the Project](Tips-for-Porting-the-Project)
-* [Telegram API in Other Languages](Telegram-API-in-other-languages)
