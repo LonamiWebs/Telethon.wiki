@@ -36,3 +36,5 @@ An entity object contains the following...
 ## Installing from Source
 ## ???
 ```
+
+We may also want to [take inspiration](https://t.me/telethonofftopic/144467) from [Rust's book](https://doc.rust-lang.org/stable/book/ch00-00-introduction.html).
