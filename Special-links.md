@@ -1,5 +1,6 @@
 HTTP links:
 * https://t.me/bot?start=foo. Starts @bot with parameter "foo".
+* https://t.me/share/url?url=foo. Lets the user select a chat and have their input be "foo".
 
 TG links:
 * [tg://resolve?domain=bot&start=foo](https://t.me/bot?start=foo). Starts @bot with parameter "foo".
