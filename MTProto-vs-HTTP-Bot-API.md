@@ -1,6 +1,3 @@
-HTTP Bot API vs MTProto comparison
-==================================
-
 This page aims to show that
 [MTProto](https://core.telegram.org/mtproto) is superior to the [HTTP
 Bot API](https://core.telegram.org/bots/api) (from now on referred to as
