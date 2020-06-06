@@ -55,3 +55,13 @@ A Telegram bot, to check what restrictions bots, groups or channels have. It als
 ## [TerminalBot](https://github.com/SpEcHiDe/TerminalBot/tree/Telethon)
 
 A Terminal Bot, inside Telegram to execute GNU/Linux / evaluate Python commands.
+
+--
+
+## [ConfluxBot](https://confluxbot.com)
+ConfluxBot allows to connect multiple social Media accounts including Telegram, Discord and Twitter at one place. Users can create cross posts between accounts and also forward messages between them by creating connections.
+
+- [Telegram Bot Link](https://telegram.me/ConfluxBot)
+- [Website](https://confluxbot.com)
+- [Video Tutorial](https://www.youtube.com/watch?v=gMmBFmCJSVA)
+- [Documentation](https://confluxbot.readthedocs.io/en/latest/)
