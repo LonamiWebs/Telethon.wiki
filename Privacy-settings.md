@@ -9,7 +9,7 @@ There are 8 "types" (keys) of privacy settings, which are separate from each oth
 * Phone Number - Whether people will be able to see your phone number
 * Added By Phone - Whether people can add you to their contact list by your phone number
 
-For each of these, you have 3 modes (rules):
+For each of these, you have 8 modes (rules):
 * All telegram users
 * Your contacts only
 * Only selected users
