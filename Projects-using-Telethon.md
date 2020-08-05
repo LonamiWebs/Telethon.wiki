@@ -61,3 +61,6 @@ ConfluxBot allows to connect multiple social Media accounts including Telegram, 
 - [Website](https://confluxbot.com)
 - [Video Tutorial](https://www.youtube.com/watch?v=gMmBFmCJSVA)
 - [Documentation](https://confluxbot.readthedocs.io/en/latest/)
+
+## [MusicGram](https://github.com/nitanmarcel/MusicGram) by [nitanmarcel](https://github.com/nitanmarcel)
+Sync your Telegram profile photo and name with songs playing on Spotify/LastFM.
