@@ -1,1 +1,0 @@
-Sync your Telegram profile photo and name with music playing from Spotify/LastFM.
