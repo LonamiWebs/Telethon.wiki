@@ -10,8 +10,7 @@ If you're looking for something like Telethon but in a different programming lan
 
 * [tdlib](https://github.com/tdlib/td), an official library made by Telegram's team. This is what Telegram X uses. You can find more information in [tdlib's official documentation](https://core.telegram.org/tdlib/docs/).
 
-JavaScript
-==========
+## JavaScript
 
 * [gramjs](https://github.com/gram-js/gramjs) made by [painor](https://github.com/painor), a Telegram client implementation in JavaScript.
 
