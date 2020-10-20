@@ -16,6 +16,8 @@ If you're looking for something like Telethon but in a different programming lan
 
 * [@mtproto/core](https://github.com/alik0211/mtproto-core) made by [Ali Gasymov](https://github.com/alik0211), a library for the browser and nodejs installable via [npm](https://www.npmjs.com/package/@mtproto/core).
 
+* [mtproto-js](https://github.com/spalt08/mtproto-js) made by [spalt08](https://github.com/spalt08), created for Telegram JS Contest 2020.
+
 ## Kotlin
 
 * [Kotlogram](https://github.com/badoualy/kotlogram) made by [@badoualy](https://github.com/badoualy), a Telegram implementation written in Kotlin (one of the [official](https://blog.jetbrains.com/kotlin/2017/05/kotlin-on-android-now-official/) languages for [Android](https://developer.android.com/kotlin/index.html)). Currently as a beta– yet working. *Not updated since 2017*
