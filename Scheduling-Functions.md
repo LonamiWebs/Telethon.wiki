@@ -72,7 +72,7 @@ async def greet_me():
     await client.send_message('me', 'Good Morning To Myself !')
 
 scheduler = AsyncIOScheduler()
-scheduler.add_job(greet_me, trigger="cron", hour=06)
+scheduler.add_job(greet_me, trigger="cron", hour=6)
 scheduler.start()
 ```
 
