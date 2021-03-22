@@ -40,6 +40,10 @@ Opensource Telegram based cloud storage.
 
 Mount Telegram dialogs and channels as a Virtual File System.
 
+## [tg-archive](https://github.com/knadh/tg-archive) by [knadh](https://github.com/knadh)
+
+A tool for exporting Telegram group chats into static websites, preserving chat history like mailing list archives.
+
 ---
 
 ## [telegram-export](https://github.com/expectocode/telegram-export) by [expectocode](https://github.com/expectocode/)
