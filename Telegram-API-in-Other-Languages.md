@@ -12,9 +12,9 @@ If you're looking for something like Telethon but in a different programming lan
 
 ## JavaScript
 
-* [gramjs](https://github.com/gram-js/gramjs) made by [painor](https://github.com/painor), a Telegram client implementation in JavaScript.
+* [@mtproto/core](https://mtproto-core.js.org/) made by [Ali Gasymov](https://github.com/alik0211), a Telegram API JS (MTProto) client library for Node.js and browser
 
-* [@mtproto/core](https://github.com/alik0211/mtproto-core) made by [Ali Gasymov](https://github.com/alik0211), a library for the browser and nodejs installable via [npm](https://www.npmjs.com/package/@mtproto/core).
+* [gramjs](https://github.com/gram-js/gramjs) made by [painor](https://github.com/painor), a Telegram client implementation in JavaScript.
 
 * [mtproto-js](https://github.com/spalt08/mtproto-js) made by [spalt08](https://github.com/spalt08), created for Telegram JS Contest 2020.
 
