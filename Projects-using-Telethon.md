@@ -68,3 +68,6 @@ ConfluxBot allows to connect multiple social Media accounts including Telegram, 
 
 ## [MusicGram](https://github.com/nitanmarcel/MusicGram) by [nitanmarcel](https://github.com/nitanmarcel)
 Sync your Telegram profile photo and name with songs playing on Spotify/LastFM.
+
+## [Media-Search-Bot](https://github.com/SpEcHiDe/Media-Search-bot)
+Search Videos / Audio / Documents / GiF using InLine mode of a specific chat, without using any database.
