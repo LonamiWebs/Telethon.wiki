@@ -77,3 +77,6 @@ The ultimate tool to automate custom telegram message forwarding. It supports tw
 
 ## [Ultroid](https://github.com/TeamUltroid/Ultroid) by [TeamUltroid](https://github.com/TeamUltroid)
 The Pluggable Telethon UserBot, made from scratch, which is aimed to increase security with addition of many other useful features.
+
+## [E-Book Converter Bot](https://github.com/yshalsager/ebook-converter-bot) by [yshalsager](https://github.com/yshalsager)
+A bot that converts e-books to various formats, powered by calibre! Currently, it supports 34 input formats and 19 output formats.
