@@ -1,0 +1,2 @@
+# [simplebot_tg](https://github.com/Nenirey/simplebot_tg)
+Is an email based telegram bridge using Telethon and [simplebot](https://github.com/simplebot-org/simplebot) to communicate with telegram chats using the email.
