@@ -89,3 +89,6 @@ A bot that converts e-books to various formats, powered by calibre! Currently, i
 # [simplebot_tg](https://github.com/Nenirey/simplebot_tg)
 
 **Deltachat Telegram bridge** is an email based telegram bridge using Telethon and [simplebot](https://github.com/simplebot-org/simplebot) to communicate with telegram chats using the email.
+
+## [telminal](https://github.com/fristhon/telminal)
+Telminal is a Python package that helps you have your own server assistant Telegram bot. You can use Telminal as a terminal or to download & upload files.
