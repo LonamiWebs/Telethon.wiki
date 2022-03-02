@@ -86,9 +86,12 @@ The Pluggable Telethon UserBot, made from scratch, which is aimed to increase se
 
 A bot that converts e-books to various formats, powered by calibre! Currently, it supports 34 input formats and 19 output formats.
 
-# [simplebot_tg](https://github.com/Nenirey/simplebot_tg)
+## [simplebot_tg](https://github.com/Nenirey/simplebot_tg)
 
 **Deltachat Telegram bridge** is an email based telegram bridge using Telethon and [simplebot](https://github.com/simplebot-org/simplebot) to communicate with telegram chats using the email.
 
 ## [telminal](https://github.com/fristhon/telminal)
 Telminal is a Python package that helps you have your own server assistant Telegram bot. You can use Telminal as a terminal or to download & upload files.
+
+## [adaptor:ex](https://gitlab.com/machina_ex/adaptor_ex/adaptor_ex_server)
+A graphical flow editor storytelling engine. Connect External Software and Hardware with the Telegram Mesenger to create Games and Stories for Theater and Live Games, Escape Rooms, Scavenger Hunts and so forth.
