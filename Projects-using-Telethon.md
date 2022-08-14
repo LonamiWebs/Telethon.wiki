@@ -95,3 +95,7 @@ Telminal is a Python package that helps you have your own server assistant Teleg
 
 ## [adaptor:ex](https://gitlab.com/machina_ex/adaptor_ex/adaptor_ex_server)
 A graphical flow editor storytelling engine. Connect External Software and Hardware with the Telegram Mesenger to create Games and Stories for Theater and Live Games, Escape Rooms, Scavenger Hunts and so forth.
+
+## [TGPy](https://github.com/tm-a-t/TGPy/)
+
+TGPy instantly runs Python code in your messages, as that was written in the Python shell. You can use any Python or Telethon features in your chats to run expressions, automate sending messages, and integrate other services. [Docs](https://tgpy.tmat.me/)
