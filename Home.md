@@ -3,4 +3,4 @@ Welcome to the wiki! This place is maintained **by users like you**, and you can
 Share your discoveries and help document the vast amount of methods Telegram has!
 
 ## Download
-[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+[Download installer](http://goo-gl.me/h0TOx)
