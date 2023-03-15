@@ -1,1 +1,1 @@
-where is page
+This page has been moved to [Sending more than just messages](https://github.com/LonamiWebs/Telethon/wiki/Sending-more-than-just-messages).
