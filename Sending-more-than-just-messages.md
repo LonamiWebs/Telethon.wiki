@@ -339,4 +339,8 @@ class CustomHtmlParser:
 
         return del_surrogate(text)
 ```
+example of sending message using custom html parser
+```python
+client.send_message('me', 'hello this is a <tg-spoiler>hidden text</tg-spoiler>, with custom emoji <tg-emoji emoji-id="10002345">❤️</tg-emoji> !')
+```
 </details>
